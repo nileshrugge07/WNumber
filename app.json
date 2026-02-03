@@ -1,42 +1,42 @@
 {
   "expo": {
-    "name": "WNumber",
-    "slug": "WNumber",
+    "name": "DirectChat",
+    "slug": "DirectChat",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "wnumber",
+    "icon": "./assets/images/logo.png",
+    "scheme": "directchat",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/logo.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.nileshrugge07.directchat",
+      "versionCode": 1
     },
     "web": {
       "bundler": "metro",
-      "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
       "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
-        }
-      ]
+      "expo-splash-screen"
     ],
-    "experiments": {
-      "typedRoutes": true
+    "owner": "nileshrugge07",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "40583400-efa8-4102-ac46-bcc6b5487ebb"
+      }
     }
   }
 }
